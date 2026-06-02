@@ -1,0 +1,1 @@
+gene_id,GENENAME,log2FC_PABA_vs_NC,padj_PABA_vs_NC,direction_PABA_vs_NC,log2FC_DMTS_vs_NC,padj_DMTS_vs_NC,direction_DMTS_vs_NC,log2FC_DMTS_vs_PABA,padj_DMTS_vs_PABA,direction_DMTS_vs_PABA,same_direction_all3

@@ -1,0 +1,7 @@
+branch,detected,n
+Ca2_NFAT,TRUE,16
+PI3K_AKT_mTOR,TRUE,30
+PKCtheta_NFkB,FALSE,1
+PKCtheta_NFkB,TRUE,18
+Ras_MAPK_AP1,TRUE,39
+Vav1_cytoskeleton,TRUE,28

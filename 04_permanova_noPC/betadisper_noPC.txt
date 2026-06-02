@@ -1,0 +1,31 @@
+
+	Homogeneity of multivariate dispersions
+
+Call: betadisper(d = dist_mat, group = meta$group)
+
+No. of Positive Eigenvalues: 11
+No. of Negative Eigenvalues: 0
+
+Average distance to median:
+   NC  PABA  DMTS 
+15.14 14.37 13.22 
+
+Eigenvalues for PCoA axes:
+(Showing 8 of 11 eigenvalues)
+ PCoA1  PCoA2  PCoA3  PCoA4  PCoA5  PCoA6  PCoA7  PCoA8 
+1411.0  557.3  373.3  278.7  264.9  217.1  214.3  197.8 
+Analysis of Variance Table
+
+Response: Distances
+          Df Sum Sq Mean Sq F value Pr(>F)
+Groups     2  7.504  3.7520  0.7898  0.483
+Residuals  9 42.752  4.7503               
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 9999
+
+Response: Distances
+          Df Sum Sq Mean Sq      F N.Perm Pr(>F)
+Groups     2  7.504  3.7520 0.7898   9999 0.4811
+Residuals  9 42.752  4.7503                     

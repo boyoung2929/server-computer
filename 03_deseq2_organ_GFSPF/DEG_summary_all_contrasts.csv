@@ -1,0 +1,7 @@
+comparison,DEG_padj05_lfc05,up_padj05_lfc05,down_padj05_lfc05,DEG_padj10_lfc025
+SPF_vs_GF_in_Spleen,6124,2974,3150,8338
+SPF_vs_GF_in_dLN,622,365,257,1663
+dLN_vs_Spleen_in_GF,6055,2810,3245,8223
+dLN_vs_Spleen_in_SPF,702,369,333,1819
+dLN_SPF_vs_Spleen_GF,5243,2452,2791,7480
+dLN_GF_vs_Spleen_SPF,8,5,3,55

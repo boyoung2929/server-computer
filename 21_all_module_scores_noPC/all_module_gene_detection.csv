@@ -1,0 +1,388 @@
+module,gene,detected,category
+Antitumor_cytotoxic,Ifng,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Gzma,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Gzmb,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Gzmk,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Gzmm,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Prf1,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Nkg7,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Ccl3,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Ccl4,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Ccl5,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Tnf,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Fasl,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Tnfsf10,TRUE,Effector / gdT / IFN
+Antitumor_cytotoxic,Tnfsf14,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il2ra,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il2rb,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il15ra,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il18r1,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il18rap,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il12rb1,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il12rb2,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Il23r,FALSE,Effector / gdT / IFN
+gdT_cytokine_response,Ifngr1,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Ifngr2,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Stat1,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Stat3,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Stat4,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Stat5a,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Stat5b,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Irf1,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Tbx21,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Eomes,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Ccl3,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Ccl4,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Gzmb,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Gzmm,TRUE,Effector / gdT / IFN
+gdT_cytokine_response,Nkg7,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Nkg7,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Klrk1,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Klrd1,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Klrc1,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Klrc2,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Gzma,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Gzmb,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Gzmk,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Gzmm,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Prf1,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Ccl3,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Ccl4,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Ccl5,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Ifng,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Tnf,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Xcl1,TRUE,Effector / gdT / IFN
+NK_like_cytotoxic,Xcl2,FALSE,Effector / gdT / IFN
+NK_like_cytotoxic,Cx3cr1,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Ifit1,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Ifit2,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Ifit3,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Isg15,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Mx1,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Mx2,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Oas1a,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Oas2,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Oas3,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Irf7,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Stat1,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Stat2,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Usp18,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Rsad2,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Ifi204,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Rtp4,TRUE,Effector / gdT / IFN
+Type_I_IFN_ISG,Iigp1,TRUE,Effector / gdT / IFN
+IFNg_response,Ifng,TRUE,Effector / gdT / IFN
+IFNg_response,Stat1,TRUE,Effector / gdT / IFN
+IFNg_response,Irf1,TRUE,Effector / gdT / IFN
+IFNg_response,Cxcl9,FALSE,Effector / gdT / IFN
+IFNg_response,Cxcl10,FALSE,Effector / gdT / IFN
+IFNg_response,Cxcl11,FALSE,Effector / gdT / IFN
+IFNg_response,Gbp2,TRUE,Effector / gdT / IFN
+IFNg_response,Gbp4,TRUE,Effector / gdT / IFN
+IFNg_response,Gbp5,TRUE,Effector / gdT / IFN
+IFNg_response,Igtp,TRUE,Effector / gdT / IFN
+IFNg_response,Iigp1,TRUE,Effector / gdT / IFN
+IFNg_response,Tap1,TRUE,Effector / gdT / IFN
+IFNg_response,Psmb8,TRUE,Effector / gdT / IFN
+IFNg_response,Psmb9,TRUE,Effector / gdT / IFN
+IFNg_response,H2-Ab1,TRUE,Effector / gdT / IFN
+IFNg_response,H2-Eb1,TRUE,Effector / gdT / IFN
+IFNg_response,Ciita,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Nckap1l,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Lck,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Lef1,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Ptprc,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Sox13,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Sox4,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Stat5a,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Stat5b,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Syk,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Gimap5,TRUE,Effector / gdT / IFN
+GO_gdT_positive_regulation_activation,Gimap3,TRUE,Effector / gdT / IFN
+Antigen_response,Cd69,TRUE,Effector / gdT / IFN
+Antigen_response,Il2ra,TRUE,Effector / gdT / IFN
+Antigen_response,Ifng,TRUE,Effector / gdT / IFN
+Antigen_response,Tnf,TRUE,Effector / gdT / IFN
+Antigen_response,Ccl3,TRUE,Effector / gdT / IFN
+Antigen_response,Ccl4,TRUE,Effector / gdT / IFN
+Antigen_response,Ccl5,TRUE,Effector / gdT / IFN
+Antigen_response,Nr4a1,TRUE,Effector / gdT / IFN
+Antigen_response,Nr4a2,TRUE,Effector / gdT / IFN
+Antigen_response,Egr1,TRUE,Effector / gdT / IFN
+Antigen_response,Egr2,TRUE,Effector / gdT / IFN
+Antigen_response,Gzmb,TRUE,Effector / gdT / IFN
+Antigen_response,Gzmm,TRUE,Effector / gdT / IFN
+Antigen_response,Nkg7,TRUE,Effector / gdT / IFN
+Antigen_response,Prf1,TRUE,Effector / gdT / IFN
+DUSP_MAPK_feedback,Dusp1,TRUE,ERK / MAPK
+DUSP_MAPK_feedback,Dusp2,TRUE,ERK / MAPK
+DUSP_MAPK_feedback,Dusp4,TRUE,ERK / MAPK
+DUSP_MAPK_feedback,Dusp5,TRUE,ERK / MAPK
+DUSP_MAPK_feedback,Dusp6,TRUE,ERK / MAPK
+DUSP_MAPK_feedback,Dusp10,TRUE,ERK / MAPK
+ERK_immediate_early,Fos,TRUE,ERK / MAPK
+ERK_immediate_early,Fosb,TRUE,ERK / MAPK
+ERK_immediate_early,Fosl1,TRUE,ERK / MAPK
+ERK_immediate_early,Fosl2,TRUE,ERK / MAPK
+ERK_immediate_early,Jun,TRUE,ERK / MAPK
+ERK_immediate_early,Junb,TRUE,ERK / MAPK
+ERK_immediate_early,Jund,TRUE,ERK / MAPK
+ERK_immediate_early,Egr1,TRUE,ERK / MAPK
+ERK_immediate_early,Egr2,TRUE,ERK / MAPK
+ERK_immediate_early,Egr3,TRUE,ERK / MAPK
+ERK_immediate_early,Nr4a1,TRUE,ERK / MAPK
+ERK_immediate_early,Nr4a2,TRUE,ERK / MAPK
+ERK_immediate_early,Nr4a3,TRUE,ERK / MAPK
+ERK_immediate_early,Ier2,TRUE,ERK / MAPK
+ERK_immediate_early,Ier3,TRUE,ERK / MAPK
+ERK_immediate_early,Dusp1,TRUE,ERK / MAPK
+ERK_immediate_early,Dusp2,TRUE,ERK / MAPK
+ERK_immediate_early,Dusp4,TRUE,ERK / MAPK
+ERK_immediate_early,Dusp5,TRUE,ERK / MAPK
+ERK_immediate_early,Dusp6,TRUE,ERK / MAPK
+AP1_transcriptional,Fos,TRUE,ERK / MAPK
+AP1_transcriptional,Fosb,TRUE,ERK / MAPK
+AP1_transcriptional,Fosl1,TRUE,ERK / MAPK
+AP1_transcriptional,Fosl2,TRUE,ERK / MAPK
+AP1_transcriptional,Jun,TRUE,ERK / MAPK
+AP1_transcriptional,Junb,TRUE,ERK / MAPK
+AP1_transcriptional,Jund,TRUE,ERK / MAPK
+AP1_transcriptional,Batf,TRUE,ERK / MAPK
+AP1_transcriptional,Batf3,TRUE,ERK / MAPK
+AP1_transcriptional,Atf3,TRUE,ERK / MAPK
+AP1_transcriptional,Atf4,TRUE,ERK / MAPK
+TCR_MAPK_activation,Cd69,TRUE,ERK / MAPK
+TCR_MAPK_activation,Il2ra,TRUE,ERK / MAPK
+TCR_MAPK_activation,Nr4a1,TRUE,ERK / MAPK
+TCR_MAPK_activation,Nr4a2,TRUE,ERK / MAPK
+TCR_MAPK_activation,Nr4a3,TRUE,ERK / MAPK
+TCR_MAPK_activation,Egr1,TRUE,ERK / MAPK
+TCR_MAPK_activation,Egr2,TRUE,ERK / MAPK
+TCR_MAPK_activation,Fos,TRUE,ERK / MAPK
+TCR_MAPK_activation,Jun,TRUE,ERK / MAPK
+TCR_MAPK_activation,Dusp2,TRUE,ERK / MAPK
+TCR_MAPK_activation,Dusp5,TRUE,ERK / MAPK
+TCR_MAPK_activation,Tnf,TRUE,ERK / MAPK
+TCR_MAPK_activation,Ccl3,TRUE,ERK / MAPK
+TCR_MAPK_activation,Ccl4,TRUE,ERK / MAPK
+ERK_linked_proliferation,Mki67,TRUE,ERK / MAPK
+ERK_linked_proliferation,Ccna2,TRUE,ERK / MAPK
+ERK_linked_proliferation,Ccnb2,TRUE,ERK / MAPK
+ERK_linked_proliferation,Cdc20,TRUE,ERK / MAPK
+ERK_linked_proliferation,Cdc25c,TRUE,ERK / MAPK
+ERK_linked_proliferation,Plk1,TRUE,ERK / MAPK
+ERK_linked_proliferation,Foxm1,TRUE,ERK / MAPK
+ERK_linked_proliferation,E2f7,TRUE,ERK / MAPK
+ERK_linked_proliferation,E2f8,TRUE,ERK / MAPK
+ERK_linked_proliferation,Birc5,TRUE,ERK / MAPK
+ERK_linked_proliferation,Cenpf,TRUE,ERK / MAPK
+ERK_linked_proliferation,Cenpe,TRUE,ERK / MAPK
+ERK_linked_proliferation,Kif20a,TRUE,ERK / MAPK
+ERK_linked_proliferation,Kif23,TRUE,ERK / MAPK
+ERK_linked_proliferation,Nusap1,TRUE,ERK / MAPK
+ERK_linked_proliferation,Dlgap5,TRUE,ERK / MAPK
+ERK_linked_proliferation,Aspm,TRUE,ERK / MAPK
+ERK_linked_proliferation,Top2a,TRUE,ERK / MAPK
+Cell_cycle_proliferation,Mki67,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Top2a,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Ccna2,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Ccnb2,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Cdc20,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Cdc25c,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Birc5,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Cenpf,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Mcm2,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Mcm3,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Mcm4,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Mcm5,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Mcm6,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Mcm7,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Plk1,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Foxm1,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,E2f7,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,E2f8,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Kif14,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Kif20a,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Kif23,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Nusap1,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Dlgap5,TRUE,Cell cycle / TF axis
+Cell_cycle_proliferation,Aspm,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mki67,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Pcna,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mcm2,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mcm3,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mcm4,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mcm5,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mcm6,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mcm7,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,E2f1,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,E2f2,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,E2f7,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,E2f8,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Myc,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Mxd3,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Ccna2,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Ccnb1,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Ccnb2,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Cdc20,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Cdc25c,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Plk1,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Birc5,TRUE,Cell cycle / TF axis
+E2F_MYC_cell_cycle,Top2a,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Foxm1,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Plk1,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Cdc20,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Ccnb2,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Cdc25c,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Birc5,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Cenpf,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Cenpe,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Nuf2,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Kif11,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Kif14,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Kif20a,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Kif23,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Bub1,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Bub1b,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Dlgap5,TRUE,Cell cycle / TF axis
+FOXM1_mitotic,Nusap1,TRUE,Cell cycle / TF axis
+NRF2_oxidative_stress,Nfe2l2,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Hmox1,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Nqo1,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gclc,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gclm,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gsr,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Srxn1,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Txnrd1,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Slc7a11,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gsta1,FALSE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gsta2,FALSE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gstm1,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Gstm2,FALSE,Redox / metabolism / stress
+NRF2_oxidative_stress,Mgst1,FALSE,Redox / metabolism / stress
+NRF2_oxidative_stress,Fth1,TRUE,Redox / metabolism / stress
+NRF2_oxidative_stress,Ftl1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gpx1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gpx4,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gsr,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gclc,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gclm,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gss,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gstm1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gstm2,FALSE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Gstp1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Txn1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Txn2,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Txnrd1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Txnrd2,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Prdx1,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Prdx2,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Prdx3,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Prdx4,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Prdx5,TRUE,Redox / metabolism / stress
+Glutathione_thioredoxin_redox,Prdx6,TRUE,Redox / metabolism / stress
+ROS_stress_response,Sod1,TRUE,Redox / metabolism / stress
+ROS_stress_response,Sod2,TRUE,Redox / metabolism / stress
+ROS_stress_response,Cat,TRUE,Redox / metabolism / stress
+ROS_stress_response,Hmox1,TRUE,Redox / metabolism / stress
+ROS_stress_response,Nqo1,TRUE,Redox / metabolism / stress
+ROS_stress_response,Srxn1,TRUE,Redox / metabolism / stress
+ROS_stress_response,Ddit3,TRUE,Redox / metabolism / stress
+ROS_stress_response,Atf4,TRUE,Redox / metabolism / stress
+ROS_stress_response,Hspa5,TRUE,Redox / metabolism / stress
+ROS_stress_response,Hsp90b1,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Hmgcr,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Hmgcs1,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Mvd,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Mvk,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Sqle,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Lss,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Fdft1,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Dhcr7,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Dhcr24,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Insig1,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Srebf1,TRUE,Redox / metabolism / stress
+Cholesterol_biosynthesis,Srebf2,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Slc7a5,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Slc3a2,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Slc1a5,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Slc38a1,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Slc38a2,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Rps6kb1,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Eif4ebp1,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Myc,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Hk2,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Pkm,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Ldha,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Asns,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Psat1,TRUE,Redox / metabolism / stress
+mTORC1_nutrient_response,Phgdh,TRUE,Redox / metabolism / stress
+Glycolysis,Slc2a1,TRUE,Redox / metabolism / stress
+Glycolysis,Hk2,TRUE,Redox / metabolism / stress
+Glycolysis,Pfkp,TRUE,Redox / metabolism / stress
+Glycolysis,Aldoa,TRUE,Redox / metabolism / stress
+Glycolysis,Gapdh,TRUE,Redox / metabolism / stress
+Glycolysis,Pgk1,TRUE,Redox / metabolism / stress
+Glycolysis,Pgam1,TRUE,Redox / metabolism / stress
+Glycolysis,Eno1,TRUE,Redox / metabolism / stress
+Glycolysis,Pkm,TRUE,Redox / metabolism / stress
+Glycolysis,Ldha,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Ndufa1,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Ndufa2,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Ndufb8,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Ndufs1,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Ndufs2,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Sdha,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Sdhb,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Uqcrc1,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Uqcrc2,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Cox5a,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Cox6a1,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Cox7a2,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Atp5f1a,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Atp5f1b,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Atp5mc1,TRUE,Redox / metabolism / stress
+Mito_OXPHOS,Atp5pb,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Trp53,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Cdkn1a,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Bax,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Bak1,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Bbc3,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Pmaip1,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Casp3,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Casp7,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Casp8,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Casp9,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Parp1,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Gadd45a,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Gadd45b,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Ddit3,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Rad51,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Rad54l,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Exo1,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Brca1,TRUE,Redox / metabolism / stress
+Apoptosis_p53_DNA_damage,Brca2,TRUE,Redox / metabolism / stress
+TNF_NFkB_inflammation,Tnf,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Tnfsf14,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Tnfsf8,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Nfkbia,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Nfkbiz,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Rel,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Rela,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Traf1,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Tnfaip3,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Ccl3,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Ccl4,TRUE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Cxcl10,FALSE,Inflammation / antigen presentation
+TNF_NFkB_inflammation,Icam1,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,B2m,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,H2-K1,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,H2-D1,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,H2-Q7,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Tap1,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Tap2,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Tapbp,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Psmb8,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Psmb9,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Psmb10,TRUE,Inflammation / antigen presentation
+Antigen_presentation_MHC_I,Nlrc5,TRUE,Inflammation / antigen presentation

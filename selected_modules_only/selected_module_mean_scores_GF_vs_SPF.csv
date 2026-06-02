@@ -1,0 +1,13 @@
+module,microbiota,mean_score
+Type1_effector,GF,0.4057373551673998
+Type1_effector,SPF,-0.40573735516740017
+gdT17_like,GF,-0.4040853272982592
+gdT17_like,SPF,0.4040853272982558
+Cytotoxic_effector,GF,0.4234469879969299
+Cytotoxic_effector,SPF,-0.4234469879969272
+ERK_output,GF,0.7499091723523906
+ERK_output,SPF,-0.7499091723523887
+mTOR_growth_readiness,GF,0.4985870065569842
+mTOR_growth_readiness,SPF,-0.4985870065569841
+Proliferation_cell_cycle,GF,0.9225015596361508
+Proliferation_cell_cycle,SPF,-0.9225015596361517
